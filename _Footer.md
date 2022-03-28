@@ -1,0 +1,1 @@
+This is an open source project and is subject to the guidelines of GPL V3.
