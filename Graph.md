@@ -1,5 +1,3 @@
-Tab5
-
 Choose Data Columns and Graph.
 
 The following Graph are possible:
