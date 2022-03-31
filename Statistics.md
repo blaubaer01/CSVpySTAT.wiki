@@ -1,5 +1,3 @@
-Tab6
-
 ![Statistics](http://www.reh-webdesign.de/csvpystat/galerie/previews/025-CSVpySTAT_single_value_plot.png.medium.jpeg)
 
 There are different statistics graphical views.
