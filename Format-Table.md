@@ -1,5 +1,3 @@
-Tab3
-
 Format Table
 
 ![Format Table](http://www.reh-webdesign.de/csvpystat/galerie/previews/016-CSVpySTAT_Format_table.png.medium.jpeg)
