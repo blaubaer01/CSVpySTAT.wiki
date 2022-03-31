@@ -1,5 +1,3 @@
-Tab4
-
 ![join and append](http://www.reh-webdesign.de/csvpystat/galerie/previews/017-CVSpySTAT_join_append.png.medium.jpeg)
 
 Into this Tab there are two functions:
