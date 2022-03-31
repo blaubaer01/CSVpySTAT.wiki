@@ -4,14 +4,14 @@ Tab6
 
 There are different statistics graphical views.
 
-*Descriptive Statistics
-*Single Value Chart
-*Xbar/s Chart
-*Capability Analysis
-*Histogram
-*QQ-Plot
-*Test of normal distribution
-*Outlier Test
-*Linear Regression Analyze
+* Descriptive Statistics
+* Single Value Chart
+* Xbar/s Chart
+* Capability Analysis
+* Histogram
+* QQ-Plot
+* Test of normal distribution
+* Outlier Test
+* Linear Regression Analyze
 
 ![Linear Regression](http://www.reh-webdesign.de/csvpystat/galerie/previews/012-regression_analyze.png.medium.jpeg)
