@@ -4,6 +4,6 @@ Into this Tab there are two functions:
 1. join Tables
 2. append Tables
 
-First open the second file, insert the data into a second dataframe and then:
-1. join after choose the key column (you need the same column name into both dataframes), or
-2. append the second dataframe (only possible if the columns of both dataframes matching).
+First open the second file, insert the data into a second Dataframe and then:
+1. Join after choose the key column (you need the same column name into both Dataframes), or
+2. Append the second dataframe (only possible if the columns of both Dataframes matching).
