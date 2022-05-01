@@ -9,3 +9,5 @@ Into Text field the first 2 rows will been shown. Choose the file configuration 
 
 ![import File](http://www.reh-webdesign.de/csvpystat/galerie/previews/014-CSVpySTAT_import.png.medium.jpeg)
 
+[Movie Howto open File](https://youtu.be/A0sPcLresFU)
+
