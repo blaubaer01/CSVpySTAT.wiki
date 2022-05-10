@@ -1,4 +1,4 @@
-Choose the 2 effected columns how whats to cross.
+Choose the 2 effected columns how whats to cross.<br>
 There are five different option to do a cross calculation:
 
 1. cross sum table
