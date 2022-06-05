@@ -1,3 +1,11 @@
+Into the Simple Math Tab it is possible to calculate two columns, one column with value or calculate a cross table.
+
+1. Calculate two columns by: +, -, *, / 
+
+2. Calculate column with a value by: +,-,*,/,^,sqrt 
+
+3. Crosstable:
+
 Choose the 2 effected columns how whats to cross.<br>
 There are five different option to do a cross calculation:
 
