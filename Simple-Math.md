@@ -1,3 +1,6 @@
+![simple Math](http://www.reh-webdesign.de/csvpystat/galerie/previews/014-CSYpySTAT_Simple_Math_Functions.png.medium.jpeg)
+
+
 Into the Simple Math Tab it is possible to calculate two columns, one column with value or calculate a cross table.
 
 1. Calculate two columns by: +, -, *, / 
