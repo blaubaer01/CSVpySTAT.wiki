@@ -18,4 +18,4 @@ You will install them with the method : pip install [package] After install this
     Linux: python3 CSVpySTAT.py
     Windows: python CSVpySTAT.py
 
-
+![Table view](http://www.reh-webdesign.de/csvpystat/galerie/previews/006-CSVpySTAT_Datagrid.png.medium.jpeg)
