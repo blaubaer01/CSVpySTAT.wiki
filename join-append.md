@@ -1,4 +1,4 @@
-![join and append](http://www.reh-webdesign.de/csvpystat/galerie/previews/017-CVSpySTAT_join_append.png.medium.jpeg)
+![join and append](http://www.reh-webdesign.de/csvpystat/galerie/previews/008-CSVpySTAT_Join_Append_Table.png.medium.jpeg)
 
 Into this Tab there are two functions:
 1. join Tables
