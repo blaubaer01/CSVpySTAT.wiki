@@ -14,4 +14,4 @@ The following Graph are possible:
 * Pareto Plot
 * 3d Scatter Plot
 
-![scatter Plot](http://www.reh-webdesign.de/csvpystat/galerie/previews/023-CSVpySTAT_scatterplot.png.medium.jpeg)
+![scatter Plot](http://www.reh-webdesign.de/csvpystat/galerie/previews/010-CSVpySTAT_Graph_Regression_Plot.png.medium.jpeg)
