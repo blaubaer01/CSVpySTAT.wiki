@@ -1,6 +1,6 @@
 Format Table
 
-![Format Table](http://www.reh-webdesign.de/csvpystat/galerie/previews/016-CSVpySTAT_Format_table.png.medium.jpeg)
+![Format Table](http://www.reh-webdesign.de/csvpystat/galerie/previews/007-CSVpySTAT_Format_Dataframe.png.medium.jpeg)
 
 Function are:
 1. Change Format (Possible Object->String or Timedate; Integer -> Float)
