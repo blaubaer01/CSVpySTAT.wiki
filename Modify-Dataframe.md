@@ -1,4 +1,4 @@
-![Mod Dataframe](http://www.reh-webdesign.de/csvpystat/galerie/previews/028-CSVpySTAT_Modify_dataframe.png.medium.jpeg)
+![Mod Dataframe](http://www.reh-webdesign.de/csvpystat/galerie/previews/017-CSVpySTAT_Modify_Dataframe.png.medium.jpeg)
 
 There are two functions:
 * Delete
