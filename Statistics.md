@@ -12,4 +12,4 @@ There are different statistics graphical views.
 * Outlier Test
 * Linear Regression Analyze
 
-![Linear Regression](http://www.reh-webdesign.de/csvpystat/galerie/previews/012-regression_analyze.png.medium.jpeg)
+![Linear Regression](http://www.reh-webdesign.de/csvpystat/galerie/previews/011-CVSpySTAT_Statistics_Regression_Plot.png.medium.jpeg)
