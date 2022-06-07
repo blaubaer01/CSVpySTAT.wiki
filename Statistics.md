@@ -1,4 +1,4 @@
-![Statistics](http://www.reh-webdesign.de/csvpystat/galerie/previews/025-CSVpySTAT_single_value_plot.png.medium.jpeg)
+![Statistics](http://www.reh-webdesign.de/csvpystat/galerie/previews/023-CSVpySTAT_Statistics_Simple_Value_Chart.png.medium.jpeg)
 
 There are different statistics graphical views.
 
